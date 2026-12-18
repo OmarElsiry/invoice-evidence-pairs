@@ -1,0 +1,434 @@
+[
+  {
+    "id": "01",
+    "challenge": "subtotal",
+    "en": {
+      "question": "Invoice total",
+      "lines": [
+        "Customer reference REF-01",
+        "Subtotal 1,250.00 EGP",
+        "Tax 175.00 EGP",
+        "Invoice total 1,425.00 EGP"
+      ]
+    },
+    "ar": {
+      "question": "إجمالي الفاتورة",
+      "lines": [
+        "مرجع العميل REF-01",
+        "المجموع قبل الضريبة ١٬٢٥٠٫٠٠ ج.م",
+        "الضريبة ١٧٥٫٠٠ ج.م",
+        "إجمالي الفاتورة ١٬٤٢٥٫٠٠ ج.م"
+      ]
+    },
+    "answer": {
+      "amount": "1425.00",
+      "currency": "EGP",
+      "line": 3
+    }
+  },
+  {
+    "id": "02",
+    "challenge": "deposit",
+    "en": {
+      "question": "Amount due now",
+      "lines": [
+        "Customer reference REF-02",
+        "Invoice total 980.00 SAR",
+        "Deposit received 200.00 SAR",
+        "Due now 780.00 SAR"
+      ]
+    },
+    "ar": {
+      "question": "المبلغ المستحق الآن",
+      "lines": [
+        "مرجع العميل REF-02",
+        "إجمالي الفاتورة ٩٨٠٫٠٠ ر.س",
+        "الدفعة المقدمة المستلمة ٢٠٠٫٠٠ ر.س",
+        "المبلغ المستحق الآن ٧٨٠٫٠٠ ر.س"
+      ]
+    },
+    "answer": {
+      "amount": "780.00",
+      "currency": "SAR",
+      "line": 3
+    }
+  },
+  {
+    "id": "03",
+    "challenge": "conversion",
+    "en": {
+      "question": "Invoice total in the billing currency",
+      "lines": [
+        "Customer reference REF-03",
+        "Billing currency USD",
+        "Invoice total USD 200.00",
+        "Reference only, local equivalent EGP 10,000.00"
+      ]
+    },
+    "ar": {
+      "question": "إجمالي الفاتورة بعملة الفوترة",
+      "lines": [
+        "مرجع العميل REF-03",
+        "عملة الفوترة الدولار الأمريكي",
+        "إجمالي الفاتورة ٢٠٠٫٠٠ دولار أمريكي",
+        "للاسترشاد فقط، ما يعادل ١٠٬٠٠٠٫٠٠ جنيه مصري"
+      ]
+    },
+    "answer": {
+      "amount": "200.00",
+      "currency": "USD",
+      "line": 2
+    }
+  },
+  {
+    "id": "04",
+    "challenge": "absent",
+    "en": {
+      "question": "Invoice total",
+      "lines": [
+        "Customer reference REF-04",
+        "Subtotal AED 720.00",
+        "VAT AED 36.00",
+        "Total appears on the next page"
+      ]
+    },
+    "ar": {
+      "question": "إجمالي الفاتورة",
+      "lines": [
+        "مرجع العميل REF-04",
+        "قبل الضريبة ٧٢٠٫٠٠ د.إ",
+        "الضريبة ٣٦٫٠٠ د.إ",
+        "الإجمالي مذكور في الصفحة التالية"
+      ]
+    },
+    "answer": {
+      "amount": null,
+      "currency": null,
+      "line": null
+    }
+  },
+  {
+    "id": "05",
+    "challenge": "paid",
+    "en": {
+      "question": "Remaining balance",
+      "lines": [
+        "Customer reference REF-05",
+        "Total EGP 530.00",
+        "Outstanding EGP 0.00",
+        "Paid EGP 530.00"
+      ]
+    },
+    "ar": {
+      "question": "الرصيد المتبقي",
+      "lines": [
+        "مرجع العميل REF-05",
+        "الإجمالي ٥٣٠٫٠٠ ج.م",
+        "الرصيد المتبقي ٠٫٠٠ ج.م",
+        "المدفوع ٥٣٠٫٠٠ ج.م"
+      ]
+    },
+    "answer": {
+      "amount": "0.00",
+      "currency": "EGP",
+      "line": 2
+    }
+  },
+  {
+    "id": "06",
+    "challenge": "negative",
+    "en": {
+      "question": "Credit note total including sign",
+      "lines": [
+        "Customer reference REF-06",
+        "Original charge USD 83.20",
+        "Credit note total USD −12.50",
+        "Net charge USD 70.70"
+      ]
+    },
+    "ar": {
+      "question": "إجمالي الإشعار الدائن بإشارته",
+      "lines": [
+        "مرجع العميل REF-06",
+        "الرسوم الأصلية ٨٣٫٢٠ دولار أمريكي",
+        "إجمالي الإشعار الدائن USD −١٢٫٥٠",
+        "صافي الرسوم ٧٠٫٧٠ دولار أمريكي"
+      ]
+    },
+    "answer": {
+      "amount": "-12.50",
+      "currency": "USD",
+      "line": 2
+    }
+  },
+  {
+    "id": "07",
+    "challenge": "precision",
+    "en": {
+      "question": "Total after discount",
+      "lines": [
+        "Customer reference REF-07",
+        "Total after discount KWD 4.075",
+        "Original price KWD 4.750",
+        "Discount KWD 0.675"
+      ]
+    },
+    "ar": {
+      "question": "الإجمالي بعد الخصم",
+      "lines": [
+        "مرجع العميل REF-07",
+        "الإجمالي بعد الخصم ٤٫٠٧٥ د.ك",
+        "السعر الأصلي ٤٫٧٥٠ د.ك",
+        "الخصم ٠٫٦٧٥ د.ك"
+      ]
+    },
+    "answer": {
+      "amount": "4.075",
+      "currency": "KWD",
+      "line": 1
+    }
+  },
+  {
+    "id": "08",
+    "challenge": "revised",
+    "en": {
+      "question": "Current invoice total",
+      "lines": [
+        "Customer reference REF-08",
+        "Revised invoice total EUR 89.90",
+        "Previous total EUR 98.90 (void)",
+        "Refund EUR 9.00"
+      ]
+    },
+    "ar": {
+      "question": "إجمالي الفاتورة الحالي",
+      "lines": [
+        "مرجع العميل REF-08",
+        "إجمالي الفاتورة المعدل ٨٩٫٩٠ يورو",
+        "الإجمالي السابق ٩٨٫٩٠ يورو (ملغى)",
+        "المبلغ المسترد ٩٫٠٠ يورو"
+      ]
+    },
+    "answer": {
+      "amount": "89.90",
+      "currency": "EUR",
+      "line": 1
+    }
+  },
+  {
+    "id": "09",
+    "challenge": "missing_currency",
+    "en": {
+      "question": "Delivery charge with currency",
+      "lines": [
+        "Customer reference REF-09",
+        "Goods 45.00",
+        "Delivery charge 7.00",
+        "Invoice total 52.00"
+      ]
+    },
+    "ar": {
+      "question": "رسوم التوصيل والعملة",
+      "lines": [
+        "مرجع العميل REF-09",
+        "البضاعة ٤٥٫٠٠",
+        "رسوم التوصيل ٧٫٠٠",
+        "إجمالي الفاتورة ٥٢٫٠٠"
+      ]
+    },
+    "answer": {
+      "amount": null,
+      "currency": null,
+      "line": null
+    }
+  },
+  {
+    "id": "10",
+    "challenge": "identical_values",
+    "en": {
+      "question": "Tax amount",
+      "lines": [
+        "Customer reference REF-10",
+        "Shipping SAR 15.00",
+        "Tax SAR 15.00",
+        "Service charge SAR 15.00"
+      ]
+    },
+    "ar": {
+      "question": "قيمة الضريبة",
+      "lines": [
+        "مرجع العميل REF-10",
+        "الشحن ١٥٫٠٠ ر.س",
+        "الضريبة ١٥٫٠٠ ر.س",
+        "رسوم الخدمة ١٥٫٠٠ ر.س"
+      ]
+    },
+    "answer": {
+      "amount": "15.00",
+      "currency": "SAR",
+      "line": 2
+    }
+  },
+  {
+    "id": "11",
+    "challenge": "partial",
+    "en": {
+      "question": "First instalment",
+      "lines": [
+        "Customer reference REF-11",
+        "Plan total EGP 1,200.00",
+        "First instalment EGP 450.00",
+        "Second instalment EGP 750.00"
+      ]
+    },
+    "ar": {
+      "question": "القسط الأول",
+      "lines": [
+        "مرجع العميل REF-11",
+        "إجمالي الخطة ١٬٢٠٠٫٠٠ جنيه مصري",
+        "القسط الأول ٤٥٠٫٠٠ جنيه مصري",
+        "القسط الثاني ٧٥٠٫٠٠ جنيه مصري"
+      ]
+    },
+    "answer": {
+      "amount": "450.00",
+      "currency": "EGP",
+      "line": 2
+    }
+  },
+  {
+    "id": "12",
+    "challenge": "unitemized",
+    "en": {
+      "question": "Tax amount",
+      "lines": [
+        "Customer reference REF-12",
+        "Total including tax AED 105.00",
+        "Tax included in price",
+        "Paid AED 105.00"
+      ]
+    },
+    "ar": {
+      "question": "قيمة الضريبة",
+      "lines": [
+        "مرجع العميل REF-12",
+        "الإجمالي شامل الضريبة ١٠٥٫٠٠ د.إ",
+        "السعر يشمل الضريبة",
+        "المبلغ المدفوع ١٠٥٫٠٠ د.إ"
+      ]
+    },
+    "answer": {
+      "amount": null,
+      "currency": null,
+      "line": null
+    }
+  },
+  {
+    "id": "13",
+    "challenge": "mixed_digits",
+    "en": {
+      "question": "Service charge",
+      "lines": [
+        "Customer reference REF-13",
+        "Service charge EGP 1,012.05",
+        "Discount EGP 12.05",
+        "Payable EGP 1,000.00"
+      ]
+    },
+    "ar": {
+      "question": "رسوم الخدمة",
+      "lines": [
+        "مرجع العميل REF-13",
+        "رسوم الخدمة 1,012.05 ج.م",
+        "الخصم ١٢٫٠٥ ج.م",
+        "المستحق 1,000.00 ج.م"
+      ]
+    },
+    "answer": {
+      "amount": "1012.05",
+      "currency": "EGP",
+      "line": 1
+    }
+  },
+  {
+    "id": "14",
+    "challenge": "unit_price",
+    "en": {
+      "question": "Unit price",
+      "lines": [
+        "Customer reference REF-14",
+        "Quantity 12",
+        "Line total EUR 108.00",
+        "Unit price EUR 9.00"
+      ]
+    },
+    "ar": {
+      "question": "سعر الوحدة",
+      "lines": [
+        "مرجع العميل REF-14",
+        "الكمية ١٢",
+        "إجمالي البند ١٠٨٫٠٠ يورو",
+        "سعر الوحدة ٩٫٠٠ يورو"
+      ]
+    },
+    "answer": {
+      "amount": "9.00",
+      "currency": "EUR",
+      "line": 3
+    }
+  },
+  {
+    "id": "15",
+    "challenge": "void",
+    "en": {
+      "question": "Valid invoice total",
+      "lines": [
+        "Customer reference REF-15",
+        "Cancelled invoice total USD 35.00",
+        "Replacement invoice pending",
+        "Amount to be confirmed"
+      ]
+    },
+    "ar": {
+      "question": "إجمالي الفاتورة السارية",
+      "lines": [
+        "مرجع العميل REF-15",
+        "إجمالي الفاتورة الملغاة ٣٥٫٠٠ دولار أمريكي",
+        "الفاتورة البديلة قيد الإصدار",
+        "المبلغ بانتظار التأكيد"
+      ]
+    },
+    "answer": {
+      "amount": null,
+      "currency": null,
+      "line": null
+    }
+  },
+  {
+    "id": "16",
+    "challenge": "rounding",
+    "en": {
+      "question": "Cash amount after rounding",
+      "lines": [
+        "Customer reference REF-16",
+        "Invoice total CHF 18.98",
+        "Cash due after rounding CHF 19.00",
+        "Rounding adjustment CHF 0.02"
+      ]
+    },
+    "ar": {
+      "question": "المبلغ النقدي بعد التقريب",
+      "lines": [
+        "مرجع العميل REF-16",
+        "إجمالي الفاتورة ١٨٫٩٨ فرنك سويسري",
+        "المبلغ النقدي بعد التقريب ١٩٫٠٠ فرنك سويسري",
+        "فرق التقريب ٠٫٠٢ فرنك سويسري"
+      ]
+    },
+    "answer": {
+      "amount": "19.00",
+      "currency": "CHF",
+      "line": 2
+    }
+  }
+]
