@@ -1,0 +1,9 @@
+{
+  "model": "qwen4-max",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Extract the requested amount from one explicitly labelled invoice line. Return only a JSON object with the keys `amount`, `currency` and `line`. Use a string of Western digits for the amount, a decimal point, no thousands separator, and a leading minus for a negative value. Keep all decimal places shown. Use the three-letter ISO currency code and the integer line number. If the value or currency is missing, cancelled without a replacement, or requires calculation, use null for all three fields.\n\nTax amount\n0 Customer reference REF-10\n1 Shipping SAR 15.00\n2 Tax SAR 15.00\n3 Service charge SAR 15.00"
+    }
+  ]
+}
