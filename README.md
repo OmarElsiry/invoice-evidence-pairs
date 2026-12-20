@@ -41,6 +41,8 @@ This is an initial challenge set. It has no measured model results yet. It does 
 
 [Yuzu](https://yuzuapi.com/) provided API credits for this evaluation.
 
+Sponsored by [DEVSAIO](https://devsaio.lol/).
+
 ## License
 
 The original examples and evaluation protocol are available under the [Apache License 2.0](LICENSE). Model weights remain with their respective publishers.
