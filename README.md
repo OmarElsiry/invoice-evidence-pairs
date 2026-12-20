@@ -1,4 +1,5 @@
 # Invoice Evidence Pairs
+[Project documentation](https://omarelsiry.github.io/invoice-evidence-pairs/)
 
 Can a model cite the right invoice line when the shipping fee, tax and service fee all have the same value? In pair 10, a model can copy the right number from the wrong line. This test scores both.
 
@@ -42,6 +43,7 @@ This is an initial challenge set. It has no measured model results yet. It does 
 [Yuzu](https://yuzuapi.com/) provided API credits for this evaluation.
 
 Sponsored by [DEVSAIO](https://devsaio.lol/).
+[bf16.ai](https://bf16.ai/) is the provider for our planned open-source inference grant application.
 
 ## License
 
