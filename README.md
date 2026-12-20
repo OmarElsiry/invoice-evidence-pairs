@@ -37,6 +37,10 @@ This is an initial challenge set. It has no measured model results yet. It does 
 
 [Try example 10 with XiuAI](workflows/xiuai.md) using two synthetic request fixtures. The workflow is a proposed integration with no measured results yet.
 
+## Acknowledgments
+
+[Yuzu](https://yuzuapi.com/) provided API credits for this evaluation.
+
 ## License
 
 The original examples and evaluation protocol are available under the [Apache License 2.0](LICENSE). Model weights remain with their respective publishers.
